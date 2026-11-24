@@ -5,7 +5,7 @@ const Navbar = () => {
             <div className="links">
                 <a href="/">Home</a> 
                 <a href="/about">Learn More</a>
-                <a href="/create" style={{ backgroundColor: '#ffffff', color: '#08095e' , fontSize: '16px' }}
+                <a href="/create" style={{ backgroundColor: '#ffffff', color: '#08095e' , fontSize: '20px' }}
                   > Blog</a>
                 <a href="/Pricing">Pricing</a>
             </div>
