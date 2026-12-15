@@ -1,21 +1,8 @@
-import Navbar from './Navbar';
-import Home from './Home';
+import Home from "./Pages/Home";
+import "./App.css";
 
 function App() {
-  const title = 'Welcome to Paydeet Blog';
-
-  return (
-    <div className="App">
-
-      <Navbar />
-
-      <div className="content">
-        
-        <Home />
-
-      </div>
-    </div>
-  );
+  return <Home />;
 }
 
 export default App;
