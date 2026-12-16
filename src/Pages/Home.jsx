@@ -1,3 +1,4 @@
+
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
 import BlogSection from "../components/BlogSection";
@@ -8,11 +9,13 @@ function Home() {
   return (
     <>
       <Navbar />
+
       <main>
         <Hero />
         <BlogSection />
         <CTA />
       </main>
+
       <Footer />
     </>
   );
