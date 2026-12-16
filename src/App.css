@@ -1,3 +1,4 @@
+
 /* GENERAL STYLING */
 
 * {
@@ -383,6 +384,12 @@ input {
 .social-links {
   display: flex;
   gap: 18px;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 /* TABLET RESPONSIVENESS */
