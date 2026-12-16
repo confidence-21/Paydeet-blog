@@ -1,4 +1,41 @@
-import { Clock, CalendarDays } from "lucide-react";
+
+function ClockIcon() {
+  return (
+    <svg
+      width="13"
+      height="13"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <circle cx="12" cy="12" r="10" />
+      <path d="M12 6v6l4 2" />
+    </svg>
+  );
+}
+
+function CalendarIcon() {
+  return (
+    <svg
+      width="13"
+      height="13"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <rect x="3" y="4" width="18" height="18" rx="2" />
+      <path d="M16 2v4M8 2v4M3 10h18" />
+    </svg>
+  );
+}
 
 function BlogCard({ image, title, description, date, readTime }) {
   return (
@@ -28,12 +65,12 @@ function BlogCard({ image, title, description, date, readTime }) {
 
       <div className="blog-details">
         <span>
-          <Clock size={13} />
+          <ClockIcon />
           {readTime}
         </span>
 
         <span>
-          <CalendarDays size={13} />
+          <CalendarIcon />
           {date}
         </span>
       </div>
